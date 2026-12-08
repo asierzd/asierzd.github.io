@@ -3,45 +3,175 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Asier ZD webpage</title>
+    <title>Asier ZD · Software Engineer · DevOps · Robotics</title>
+    <meta name="description" content="Asier ZD — software engineer with MSc degrees in Robotics and DevOps. Projects in Kubernetes, MLOps, robotics and AI.">
+    <meta name="author" content="Asier ZD">
+    <meta name="color-scheme" content="light dark">
+    <link rel="canonical" href="https://asierzd.github.io/">
+
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Asier ZD · Software Engineer">
+    <meta property="og:description" content="Personal projects, experience and contact.">
+    <meta property="og:url" content="https://asierzd.github.io/">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <header>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="nav" aria-label="Main">
+            <a class="brand" href="#top">AZD</a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="top">
+            <div class="avatar" aria-hidden="true">AZ</div>
             <h1>Asier ZD</h1>
-            <p>Software engineer</p>
-        </header>
-        
-        <section class="profile">
-            <h2>Profile</h2>
-            <p>Passionate and experienced software engineer.</p>
+            <p class="tagline">Software Engineer · DevOps · Robotics</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#projects">See projects</a>
+                <a class="btn" href="https://github.com/asierzd" rel="noopener">GitHub</a>
+            </div>
         </section>
 
-        <section class="projects">
-            <h2>Personal Projects</h2>
-            <ul>
-                <li>
-                    <h3>Example1</h3>
-                    <p>Example1.</p>
-                </li>
-                <li>
-                    <h3>Example2</h3>
-                    <p>Example2.</p>
-                </li>
-                <li>
-                    <h3>Example3</h3>
-                    <p>Example3.</p>
-                </li>
+        <section id="about" aria-labelledby="about-title">
+            <h2 id="about-title">About</h2>
+            <p>
+                I am a <strong>Software Engineer</strong> with an <strong>MSc in Robotics and Control Systems</strong>
+                and an <strong>MSc in Development and Operations (DevOps)</strong>.
+            </p>
+            <p>
+                I enjoy working with Java, Python and C, and I'm especially interested in artificial intelligence,
+                DevOps, Kubernetes (K8s/K3s), ROS and robotics. On GitHub I share my university work and personal
+                projects, and I like contributing to the open source community.
+            </p>
+
+            <h3 class="subhead">Tech I work with</h3>
+            <ul class="tags" aria-label="Languages">
+                <li>Java</li><li>Python</li><li>C</li><li>Bash</li><li>Go</li><li>MATLAB</li><li>RAPID</li>
+            </ul>
+            <ul class="tags" aria-label="DevOps and cloud">
+                <li>Docker</li><li>Kubernetes</li><li>K3s</li><li>AWS EKS</li><li>Terraform</li><li>Helm</li>
+                <li>ArgoCD</li><li>GitHub Actions</li><li>GitLab CI</li><li>Prometheus</li><li>Grafana</li><li>Linux</li>
+            </ul>
+            <ul class="tags" aria-label="AI and robotics">
+                <li>PyTorch</li><li>TensorFlow</li><li>MLflow</li><li>ROS</li><li>ABB RobotStudio</li>
             </ul>
         </section>
 
-        <section class="contact">
-            <h2>Contact</h2>
-            <p>Email: johndoe@example.com</p>
-            <p>LinkedIn: <a href="https://www.linkedin.com/in/johndoe/">linkedin.com/in/johndoe</a></p>
-            <p>GitHub: <a href="https://github.com/johndoe">github.com/johndoe</a></p>
+        <section id="projects" aria-labelledby="projects-title">
+            <h2 id="projects-title">Projects</h2>
+
+            <h3 class="subhead">DevOps &amp; Cloud</h3>
+            <div class="cards">
+                <article class="card">
+                    <h3>DevOps / MLOps architecture on AWS</h3>
+                    <p>MSc thesis: an integrated DevOps, MLOps and GitOps platform on AWS EKS provisioned with Terraform,
+                        with ArgoCD, MLflow, a FastAPI model service, and Prometheus/Grafana monitoring.</p>
+                    <ul class="tags"><li>AWS EKS</li><li>Terraform</li><li>ArgoCD</li><li>MLflow</li><li>Prometheus</li></ul>
+                    <p class="card-links"><a href="https://github.com/asierzd/TFM-DEVOPS-UNIR" rel="noopener">Code →</a></p>
+                </article>
+                <article class="card">
+                    <h3>DevOps Platform</h3>
+                    <p>Local CI/CD and GitOps platform: Minikube cluster scripts, ArgoCD continuous delivery,
+                        GitHub Actions pipelines and self-hosted runners via Actions Runner Controller.</p>
+                    <ul class="tags"><li>Kubernetes</li><li>ArgoCD</li><li>GitHub Actions</li><li>Docker</li></ul>
+                    <p class="card-links">
+                        <a href="https://github.com/asierzd/devops-platform" rel="noopener">Code →</a>
+                        <a href="https://github.com/asierzd/devops-platform-gitops" rel="noopener">GitOps repo →</a>
+                    </p>
+                </article>
+                <article class="card">
+                    <h3>Financial Analysis Platform</h3>
+                    <p>Private, local-only personal finance app: imports bank transactions, auto-classifies them,
+                        flags fees, duplicates and unusual movements, and provides financial analysis.</p>
+                    <ul class="tags"><li>Python</li><li>Containers</li></ul>
+                    <p class="card-links"><a href="https://github.com/asierzd/financial-analysis-platform" rel="noopener">Code →</a></p>
+                </article>
+            </div>
+
+            <h3 class="subhead">Robotics &amp; AI</h3>
+            <div class="cards">
+                <article class="card">
+                    <h3>Hanoi Towers with an ABB robot</h3>
+                    <p>Recursive solution to the Towers of Hanoi executed as a pick-and-place task by an ABB
+                        industrial robot, programmed in RAPID.</p>
+                    <ul class="tags"><li>RAPID</li><li>ABB RobotStudio</li><li>Recursion</li></ul>
+                    <p class="card-links"><a href="https://github.com/asierzd/HanoiTowersABBRobot" rel="noopener">Code →</a></p>
+                </article>
+                <article class="card">
+                    <h3>Multilayer Perceptron in C</h3>
+                    <p>A multilayer perceptron written from scratch in C, capable of running forward propagation
+                        (inference).</p>
+                    <ul class="tags"><li>C</li><li>Neural networks</li></ul>
+                    <p class="card-links"><a href="https://github.com/asierzd/Multilayer-Perceptron-In-C" rel="noopener">Code →</a></p>
+                </article>
+                <article class="card">
+                    <h3>Data Analytics</h3>
+                    <p>MSc coursework on data processing, PCA analysis and model selection.</p>
+                    <ul class="tags"><li>Python</li><li>Jupyter</li><li>PCA</li></ul>
+                    <p class="card-links"><a href="https://github.com/asierzd/DataAnalytics" rel="noopener">Code →</a></p>
+                </article>
+                <article class="card">
+                    <h3>Artificial Vision</h3>
+                    <p>Image processing and computer vision exercises from the MSc, implemented in MATLAB.</p>
+                    <ul class="tags"><li>MATLAB</li><li>Computer vision</li></ul>
+                    <p class="card-links"><a href="https://github.com/asierzd/ArtificialVision" rel="noopener">Code →</a></p>
+                </article>
+            </div>
+
+            <h3 class="subhead">Software Engineering fundamentals</h3>
+            <div class="cards">
+                <article class="card">
+                    <h3>Algorithms and Complexity</h3>
+                    <p>Complexity analysis, sorting, divide and conquer, backtracking / branch &amp; bound,
+                        greedy and dynamic programming.</p>
+                    <ul class="tags"><li>Java</li><li>Algorithms</li></ul>
+                    <p class="card-links"><a href="https://github.com/asierzd/Algorithms-And-Complexity-Practices" rel="noopener">Code →</a></p>
+                </article>
+                <article class="card">
+                    <h3>Programming Fundamentals in C</h3>
+                    <p>Agenda manager built with linked lists and dynamic memory allocation, pointers and structs.</p>
+                    <ul class="tags"><li>C</li><li>Data structures</li></ul>
+                    <p class="card-links"><a href="https://github.com/asierzd/Programming-Fundamentals-in-C-Practices" rel="noopener">Code →</a></p>
+                </article>
+            </div>
         </section>
-    </div>
+
+        <section id="education" aria-labelledby="education-title">
+            <h2 id="education-title">Education</h2>
+            <ul class="timeline">
+                <!-- TODO: add institutions and years -->
+                <li><strong>MSc in Development and Operations (DevOps)</strong></li>
+                <li><strong>MSc in Robotics and Control Systems</strong></li>
+                <li><strong>BSc in Software Engineering</strong></li>
+            </ul>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact</h2>
+            <ul class="contact-list">
+                <!-- TODO: add email / LinkedIn if you want them public -->
+                <li><a href="https://github.com/asierzd" rel="noopener">github.com/asierzd</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year">2026</span> Asier ZD</p>
+    </footer>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
